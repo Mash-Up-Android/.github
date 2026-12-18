@@ -1,8 +1,38 @@
-# Mash-Up Android Team
+# Mash-Up Android 17th Team
+
+<!-- 17기 -->
+
+### Staff
+
+<table>
+    <tr align="center">
+        <td><B>전희훈<B></td>
+        <td><B>심은석<B></td>
+    </tr>
+    <tr align="center">
+        <td>
+            <img src="https://github.com/citytexi.png" width="100" height="100">
+            <br>
+            <a href="https://github.com/citytexi"><I>citytexi</I></a>
+        </td>
+        <td>
+            <img src="https://github.com/simeunseok.png" width="100" height="100">
+            <br>
+            <a href="https://github.com/simeunseok"><I>simeunseok</I></a>
+        </td>
+    </tr>
+</table>
+
+### Members
+
+<!-- 17기 멤버 확정 후 추가 -->
+
+<br>
 
 <!-- 16기 -->
-<!-- <summary><b>[ 🧑‍🧑‍🧒‍🧒 Mash-Up Android 16th Members ]</b></summary> -->
-<!-- <div markdown="1"> -->
+<details>
+<summary><b>[ 🧑‍🧑‍🧒‍🧒 Mash-Up Android 16th Members ]</b></summary>
+<div markdown="1">
 
 ### Staff
 
@@ -84,8 +114,7 @@
 </table>
 
 </div>
-
-<br>
+</details>
 
 <!-- 15기 -->
 <details>
